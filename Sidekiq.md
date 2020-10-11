@@ -1,5 +1,3 @@
-# Sidekiq
-
 > Оглавление:
 > 1. [Offers searcher](https://github.com/denisssss43/rieltor_api/wiki/Sidekiq#Offers-searcher)
 > 1. [Offers parser](https://github.com/denisssss43/rieltor_api/wiki/Sidekiq#Offers-parser)
